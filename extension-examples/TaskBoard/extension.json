@@ -1,0 +1,13 @@
+{
+    "directory": "TaskBoard",
+    "name": "Task Board",
+    "version": "0.1.0",
+    "description": "Kanban-like task board with comments.",
+    "verified": true,
+    "status": true,
+    "author": "LiteERP",
+    "icon": null,
+    "setting_link": "/dashboard/task-board",
+    "email": null,
+    "support_version": "12.x"
+}
